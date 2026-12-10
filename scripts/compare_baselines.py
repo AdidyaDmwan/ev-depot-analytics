@@ -1,3 +1,4 @@
+import argparse
 import csv
 from copy import deepcopy
 from pathlib import Path
@@ -8,7 +9,19 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from src.simulator import DepotSimulator, load_config
 
 
-OUTPUT = Path("results/baseline_comparison.csv")
+DEFAULT_OUTPUT = Path("results/baseline_comparison.csv")
+
+parser = argparse.ArgumentParser(
+    description="Compare rule-based charging baselines."
+)
+parser.add_argument(
+    "--output",
+    type=Path,
+    default=DEFAULT_OUTPUT,
+    help="CSV path to write (default: results/baseline_comparison.csv,"
+         " relative to the current directory).",
+)
+OUTPUT = parser.parse_args().output
 
 scenarios = {
     "default_schedule": [48, 64],

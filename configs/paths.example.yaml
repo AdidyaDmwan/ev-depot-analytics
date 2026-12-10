@@ -1,0 +1,7 @@
+# Copy to configs/paths.yaml (git-ignored) and set the folder that holds
+# the raw UKPN Optimise Prime files used in the thesis.
+# The environment variable UKPN_DATA_DIR overrides this file.
+#
+# Example (WSL path to a Windows folder):
+#   ukpn_data_dir: /mnt/c/path/to/ukpn_data
+ukpn_data_dir: null
