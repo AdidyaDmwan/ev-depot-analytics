@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw/processed data (keep outside the repo; see configs/paths.example.yaml)
+data/raw/
+data/processed/
+*.parquet
+
+# Machine-specific paths
+configs/paths.yaml
+
+# Generated results are tracked on purpose (results/*.csv)

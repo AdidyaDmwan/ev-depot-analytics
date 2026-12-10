@@ -1,0 +1,5 @@
+scenario,departure_steps,policy,total_energy_delivered_kwh,peak_charging_power_kw,vans_meeting_target,total_vans,total_energy_shortfall_kwh
+default_schedule,"[48, 64]",vehicle_id,40.0,7.3,2,2,0.0
+default_schedule,"[48, 64]",edf,40.0,7.3,2,2,0.0
+urgent_van_first,"[64, 12]",vehicle_id,25.0,7.3,1,2,15.0
+urgent_van_first,"[64, 12]",edf,40.0,7.3,2,2,0.0

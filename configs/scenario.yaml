@@ -1,0 +1,39 @@
+# Initial deterministic test scenario.
+# Status labels distinguish evidence from experimental choices.
+
+simulation:
+  horizon_hours: 24
+  step_minutes: 15
+  status: assumed
+
+fleet:
+  number_of_vans: 2
+  battery_capacity_kwh: 50.0
+  battery_capacity_status: empirical_vehicle_type_6
+  max_vehicle_charging_power_kw: 7.3
+  max_vehicle_charging_power_status: empirical_vehicle_type_6
+
+charging:
+  number_of_chargers: 1
+  charger_power_kw: 7.3
+  charger_power_status: assumed
+  ev_charging_power_limit_kw: 7.3
+  ev_charging_power_limit_status: assumed
+  charging_efficiency: 1.0
+  charging_efficiency_status: assumed
+
+initial_conditions:
+  initial_soc: [0.30, 0.50]
+  initial_soc_status: assumed
+  arrival_step: [0, 0]
+  departure_step: [48, 64]
+  schedule_status: assumed
+
+energy_requirement:
+  departure_target_soc: [0.80, 0.80]
+  target_status: assumed
+
+tariff:
+  mode: disabled_for_initial_logic_tests
+  price_per_kwh: null
+  status: unresolved
