@@ -1,0 +1,3 @@
+vehicle_id,depot_id,ev_type_id,battery_kwh,max_kw,min_kw,depot_connection_kva,depot_buffer_kw
+701,6,6,50.0,7.3,0.7,250,25
+703,6,6,50.0,7.3,0.7,250,25

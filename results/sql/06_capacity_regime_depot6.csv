@@ -1,0 +1,4 @@
+regime,bins,mean_load_kw,max_load_kw,median_capacity_kva
+250 kVA,20646,8.34,111.54,250.0
+profiled,18473,9.19,99.33,106.0
+unknown,10,13.23,16.8,
