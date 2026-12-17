@@ -55,7 +55,7 @@ scripts/     build_sqlite.py, run_sql.py, compare_baselines.py, compare_policies
 sql/         eight commented SQLite queries (see sql/README.md)
 src/         simulator.py, load_data.py (cleaning), policy_grid.py, paths.py
 tests/       unit tests (pytest or unittest)
-references/  thesis proposal
+references/  thesis proposal (kept locally, not included in this repository)
 ```
 
 ## Setup

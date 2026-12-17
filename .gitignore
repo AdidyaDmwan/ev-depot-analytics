@@ -19,3 +19,9 @@ data/processed/
 configs/paths.yaml
 
 # Generated results are tracked on purpose (results/*.csv)
+
+# Kept locally, not published
+references/thesis-proposal.pdf
+references/thesis-proposal-old.pdf
+data/dataset_audit.md.bak
+.agents/

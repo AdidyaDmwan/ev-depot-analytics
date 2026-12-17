@@ -25,7 +25,7 @@ are distinguished from explicit simulation assumptions.
 - `experiments/`: Experiment configurations and results (empty so far).
 - `literature/`: Research notes and literature records (empty so far).
 - `paper/`: Thesis writing materials (empty so far).
-- `references/`: Research proposal and reference materials.
+- `references/`: Research proposal and reference materials (kept locally; not published in this repository).
 - `to_human/`: Documents prepared for review or discussion (empty so far).
 
 ## Research Plan
