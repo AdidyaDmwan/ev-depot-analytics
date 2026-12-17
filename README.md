@@ -25,8 +25,12 @@ Every result below is labelled by where it comes from:
 ## Data provenance
 
 - **Source:** UK Power Networks, *Optimise Prime* trial data, London Datastore:
-  <https://data.london.gov.uk/dataset/optimise-prime-e16lp>. For licence and
-  terms of use, see the source page; they are not restated here.
+  <https://data.london.gov.uk/dataset/optimise-prime-e16lp>.
+- **Licence:** the London Datastore page lists the dataset under
+  "Creative Commons Attribution", linking to
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (checked 2026-12-17).
+- **Attribution:** Contains data from UK Power Networks Optimise Prime,
+  licensed under CC BY 4.0.
 - **Tables used** (numbering follows the UKPN Data Sets Guidance):
 
   | Table | File(s) | Used for |
